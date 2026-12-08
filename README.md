@@ -153,6 +153,7 @@ Each of them can be used with any LLM provider.
 ## Analytics
 
 - 🟢 [SOV] [Plausible](https://plausible.io/) (EE) - Privacy-first website analytics, hosted on Hetzner in Germany with EU-owned CDN (Bunny). Also available as self-hosted Community Edition. No cookies, no personal data collection, GDPR-compliant out of the box.
+- 🟡 [C-EU] [Highseat](https://highseat.com/) (PL) - Cookieless web analytics with revenue from Stripe and Polar on every breakdown. Data is stored on a Hetzner dedicated server in Helsinki, Finland; the app and API are proxied through Cloudflare. Community.
 
 ## Authentication
 
