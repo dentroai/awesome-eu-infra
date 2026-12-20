@@ -175,6 +175,7 @@ Each of them can be used with any LLM provider.
 - 🔵 [SELF] [Uptime Kuma](https://uptime.kuma.pet/) (HK) - Lightweight single-container uptime monitoring to self-host. HTTP/TCP/ping/DNS checks, multiple status pages with incident view, many notification integrations. We used it before switching to Phare.
 - 🔵 [SELF] [OneUptime](https://oneuptime.com/) (US) - Full observability platform: uptime monitoring, status pages, on-call, incident management, logs, and APM. Much heavier than Uptime Kuma, but much broader feature set. Self-host for full sovereignty.
 - 🟢 [SOV] [TrustComponent Monitoring](https://www.trustcomponent.com/en/products/monitoring) (DE) - EU-hosted website and API monitoring with public and access-controlled status pages. Community.
+- 🟢 [SOV] [Titanward](https://titanward.eu) (BG) - European zero-secret website and supplier security posture monitoring (TLS/PQC, DNS, email auth, NIS2 supplier drift) hosted on EU-owned Hetzner infrastructure. Community.
 
 ## Backups
 
